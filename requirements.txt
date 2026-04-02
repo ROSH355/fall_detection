@@ -1,0 +1,8 @@
+opencv-python
+numpy
+ultralytics
+mediapipe==0.10.33
+torch
+torchvision
+streamlit
+tqdm
